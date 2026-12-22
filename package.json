@@ -14,7 +14,7 @@
     ]
   },
   "engines": {
-    "node": ">=20.3"
+    "node": ">=22.19.0"
   },
   "license": "MIT",
   "homepage": "https://proxmint.com/docs/mcp",
