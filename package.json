@@ -1,0 +1,44 @@
+{
+  "name": "pi-proxmint",
+  "version": "0.1.0",
+  "description": "Pi extension: read web pages through residential, mobile or datacenter IPs in the country you name, and check the data left.",
+  "type": "module",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "engines": {
+    "node": ">=20.3"
+  },
+  "license": "MIT",
+  "homepage": "https://proxmint.com/docs/mcp",
+  "bugs": "https://github.com/proxmint/pi-proxmint/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/proxmint/pi-proxmint.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "proxy",
+    "residential-proxy",
+    "mobile-proxy",
+    "geo",
+    "fetch",
+    "web",
+    "proxmint"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
